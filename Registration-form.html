@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <title>College Club Registration Form</title>
+    </head>
+    <body>
+        <h1>College Club Registration Form</h1>
+        <form>
+            <fieldset>
+                <legend>Student Information</legend>
+                    <label for="full-name"> Student's Full Name :</label>
+                    <input type="text"  id="full-name" name="full_name" placeholder="Enter your full name" required><br><br>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="student@college" required><br><br>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone_number" placeholder="123-456-7890" required><br><br>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="date_of_birth" required><br><br>
+                    <label for="department">Department:</label>
+                    <select id="department" name="department" required>
+                        <option value="">Choose Department</option>
+                        <option value="computer_science">Computer Science</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="mechanical">Mechanical </option>
+                        <option value="civil">Civil engineering</option>
+                        <option value="business">Business Administration</option>
+                    </select>
+            </fieldset>
+            <fieldset>
+                <legend>Year of Study</legend>
+                    <input type="radio" id="first" name="year" value="first" required>
+                    <label for="first">First Year</label>
+                    <input type="radio" id="second" name="year" value="second">
+                    <label for="second">Second Year</label>
+                    <input type="radio" id="third" name="year" value="third">
+                    <label for="third">Third Year</label>
+                    <input type="radio" id="fourth" name="year" value="fourth">
+                    <label for="fourth">Fourth Year</label>
+            </fieldset>
+            <fieldset>
+                <legend>Clubs Interested In</legend>
+                <input type="checkbox" id="coding" name="clubs" value="coding">
+                <label for="coding">Coding Club</label>
+                <input type="checkbox" id="music" name="clubs" value="music">
+                <label for="music">Music Club</label>
+                <input type="checkbox" id="sports" name="clubs" value="sports">
+                <label for="sports">Sports Club</label><br><br>
+                <label for="reason">Why do you want to join:</label><br>
+                <textarea id="reason" name="reason" rows="5" cols="30" placeholder="write your reason here" required></textarea><br>
+                <button type="submit">Submit Registration </button>
+            </fieldset>
+        </form>
+    </body>
+</html>
